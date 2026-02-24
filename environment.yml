@@ -1,0 +1,14 @@
+name: gpr-research
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - pip
+  - pip:
+      - numpy>=1.22
+      - scipy>=1.8
+      - scikit-learn>=1.0
+      - matplotlib>=3.5
+      - plotly>=5.0
+      - tqdm>=4.60
+      - pytest>=7.0
